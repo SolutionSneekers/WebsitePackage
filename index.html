@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebSolutions - Professional Web Development</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">Web<span class="highlight">Solutions</span></div>
+            <button class="menu-toggle" aria-label="Toggle Menu">
+                <i class="fas fa-bars"></i>
+            </button>
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#packages">Pricing</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <h1>Take Your Small Business <br><span>Online Today</span></h1>
+            <p>Get discovered by local customers. Affordable, professional websites designed specifically for small businesses, shops, and service providers.</p>
+            <div class="hero-btns">
+                <a href="#packages" class="btn btn-primary">See Affordable Plans</a>
+                <a href="#contact" class="btn btn-outline-light">Free Consultation</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2>Grow Your Local Business</h2>
+                <p>We help you get found on Google and attract more customers.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <i class="fas fa-map-marked-alt"></i>
+                    <h3>Google Visibility</h3>
+                    <p>We set up your Google My Business profile so local customers can find you on Maps.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-mobile-alt"></i>
+                    <h3>Mobile Ready</h3>
+                    <p>Your site will look great on phones, where most of your customers are searching.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fab fa-whatsapp"></i>
+                    <h3>WhatsApp Chat</h3>
+                    <p>Let customers chat with you directly from your website to book services.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-rupee-sign"></i>
+                    <h3>Budget Friendly</h3>
+                    <p>High-quality websites at prices that fit a small business budget.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="packages" class="packages">
+        <div class="container">
+            <div class="section-header">
+                <h2>Simple & Transparent Pricing</h2>
+                <p>Choose the plan that fits your stage of growth. Hosting and Domain are external.</p>
+            </div>
+            
+            <div class="package-grid">
+                <!-- Tier 1: Starter -->
+                <div class="package-card">
+                    <div class="package-card-inner">
+                        <div class="package-card-front">
+                            <div class="package-header">
+                                <h3>Starter <button class="info-btn" aria-label="More Info"><i class="fas fa-info-circle"></i></button></h3>
+                                <div class="price">₹3,999</div>
+                                <span class="period">One-time development</span>
+                            </div>
+                            <div class="package-body">
+                                <ul>
+                                    <li><i class="fas fa-check"></i> 1 Page Website</li>
+                                    <li><i class="fas fa-check"></i> Mobile Responsive</li>
+                                    <li><i class="fas fa-check"></i> Click-to-Call Button</li>
+                                    <li><i class="fas fa-check"></i> Social Media Links</li>
+                                    <li class="disabled"><i class="fas fa-times"></i> Google Maps Setup</li>
+                                    <li class="disabled"><i class="fas fa-times"></i> WhatsApp Chat</li>
+                                </ul>
+                                <a href="#contact" class="btn-select">Select Starter</a>
+                            </div>
+                        </div>
+                        <div class="package-card-back">
+                            <div class="back-header">
+                                <h3>Starter Details</h3>
+                                <button class="close-btn"><i class="fas fa-times"></i></button>
+                            </div>
+                            <div class="back-content">
+                                <p>The Starter plan is perfect for individuals or new businesses who need a clean, professional one-page presence quickly.</p>
+                                <h4>What's Included:</h4>
+                                <ul>
+                                    <li><strong>Single Page:</strong> A beautifully designed landing page covering your services and contact info.</li>
+                                    <li><strong>Mobile First:</strong> Fully optimized for smartphones and tablets.</li>
+                                    <li><strong>Direct Contact:</strong> Integrated click-to-call and email links for instant leads.</li>
+                                    <li><strong>Social Links:</strong> Connections to your Facebook, Instagram, or LinkedIn profiles.</li>
+                                    <li><strong>Fast Delivery:</strong> Get your site live within 3-5 business days.</li>
+                                </ul>
+                                <a href="#contact" class="btn-select">Get Started</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tier 2: Growth -->
+                <div class="package-card">
+                    <div class="package-card-inner">
+                        <div class="package-card-front">
+                            <div class="package-header">
+                                <h3>Growth <button class="info-btn" aria-label="More Info"><i class="fas fa-info-circle"></i></button></h3>
+                                <div class="price">₹7,999</div>
+                                <span class="period">One-time development</span>
+                            </div>
+                            <div class="package-body">
+                                <ul>
+                                    <li><i class="fas fa-plus-circle"></i> <strong>Everything in Starter +</strong></li>
+                                    <li><i class="fas fa-check"></i> Up to 3 Pages</li>
+                                    <li><i class="fas fa-check"></i> <strong>Google Maps Listing</strong></li>
+                                    <li><i class="fas fa-check"></i> Basic Image Gallery</li>
+                                    <li class="disabled"><i class="fas fa-times"></i> WhatsApp Chat</li>
+                                    <li class="disabled"><i class="fas fa-times"></i> Basic SEO</li>
+                                </ul>
+                                <a href="#contact" class="btn-select">Select Growth</a>
+                            </div>
+                        </div>
+                        <div class="package-card-back">
+                            <div class="back-header">
+                                <h3>Growth Details</h3>
+                                <button class="close-btn"><i class="fas fa-times"></i></button>
+                            </div>
+                            <div class="back-content">
+                                <p>Ideal for growing businesses that need to showcase multiple services and want local customers to find them easily.</p>
+                                <h4>What's Included:</h4>
+                                <ul>
+                                    <li><strong>Multi-Page:</strong> Up to 3 dedicated pages (e.g., Home, Services, About).</li>
+                                    <li><strong>Google Maps:</strong> We set up and optimize your Google My Business profile for local search.</li>
+                                    <li><strong>Visual Showcase:</strong> A high-quality image gallery to display your work or products.</li>
+                                    <li><strong>Custom Messaging:</strong> Tailored content to highlight your unique selling points.</li>
+                                </ul>
+                                <a href="#contact" class="btn-select">Choose Growth</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tier 3: Professional -->
+                <div class="package-card featured">
+                    <div class="package-card-inner">
+                        <div class="package-card-front">
+                            <div class="popular-tag">Best Value</div>
+                            <div class="package-header">
+                                <h3>Professional <button class="info-btn" aria-label="More Info"><i class="fas fa-info-circle"></i></button></h3>
+                                <div class="price">₹12,999</div>
+                                <span class="period">One-time development</span>
+                            </div>
+                            <div class="package-body">
+                                <ul>
+                                    <li><i class="fas fa-plus-circle"></i> <strong>Everything in Growth +</strong></li>
+                                    <li><i class="fas fa-check"></i> Up to 6 Pages</li>
+                                    <li><i class="fas fa-check"></i> <strong>WhatsApp Chat Integration</strong></li>
+                                    <li><i class="fas fa-check"></i> Inquiry Form (Email)</li>
+                                    <li class="disabled"><i class="fas fa-times"></i> Basic SEO Setup</li>
+                                    <li class="disabled"><i class="fas fa-times"></i> Admin Panel</li>
+                                </ul>
+                                <a href="#contact" class="btn-select btn-primary-alt">Select Pro</a>
+                            </div>
+                        </div>
+                        <div class="package-card-back">
+                            <div class="back-header">
+                                <h3>Professional Details</h3>
+                                <button class="close-btn"><i class="fas fa-times"></i></button>
+                            </div>
+                            <div class="back-content">
+                                <p>Our most popular plan, designed for professionals who want to automate their lead capture and communication.</p>
+                                <h4>What's Included:</h4>
+                                <ul>
+                                    <li><strong>Full Structure:</strong> Up to 6 pages to cover every aspect of your business.</li>
+                                    <li><strong>WhatsApp Chat:</strong> Direct floating chat button to connect with customers instantly.</li>
+                                    <li><strong>Smart Inquiry:</strong> Advanced contact forms that send details straight to your email.</li>
+                                    <li><strong>Dynamic Layouts:</strong> More complex design elements to stand out from competitors.</li>
+                                </ul>
+                                <a href="#contact" class="btn-select btn-primary-alt">Go Pro Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tier 4: Business Elite -->
+                <div class="package-card">
+                    <div class="package-card-inner">
+                        <div class="package-card-front">
+                            <div class="package-header">
+                                <h3>Business Elite <button class="info-btn" aria-label="More Info"><i class="fas fa-info-circle"></i></button></h3>
+                                <div class="price">₹19,999</div>
+                                <span class="period">One-time development</span>
+                            </div>
+                            <div class="package-body">
+                                <ul>
+                                    <li><i class="fas fa-plus-circle"></i> <strong>Everything in Pro +</strong></li>
+                                    <li><i class="fas fa-check"></i> Up to 10 Pages</li>
+                                    <li><i class="fas fa-check"></i> <strong>Basic SEO Setup</strong></li>
+                                    <li><i class="fas fa-check"></i> Custom Professional Design</li>
+                                    <li><i class="fas fa-check"></i> 1 Business Email ID</li>
+                                    <li class="disabled"><i class="fas fa-times"></i> Admin Panel</li>
+                                </ul>
+                                <a href="#contact" class="btn-select">Select Elite</a>
+                            </div>
+                        </div>
+                        <div class="package-card-back">
+                            <div class="back-header">
+                                <h3>Elite Details</h3>
+                                <button class="close-btn"><i class="fas fa-times"></i></button>
+                            </div>
+                            <div class="back-content">
+                                <p>Comprehensive digital solution for established businesses aiming for higher search rankings and a premium brand feel.</p>
+                                <h4>What's Included:</h4>
+                                <ul>
+                                    <li><strong>Extensive Content:</strong> Up to 10 pages for detailed service descriptions and blogs.</li>
+                                    <li><strong>SEO Ready:</strong> Technical SEO setup including Meta tags, Alt tags, and Sitemap.</li>
+                                    <li><strong>Premium Design:</strong> Fully custom UI/UX elements tailored to your brand identity.</li>
+                                    <li><strong>Professionalism:</strong> Includes 1 professional business email account setup.</li>
+                                </ul>
+                                <a href="#contact" class="btn-select">Choose Elite</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tier 5: E-Store -->
+                <div class="package-card">
+                    <div class="package-card-inner">
+                        <div class="package-card-front">
+                            <div class="package-header">
+                                <h3>E-Store <button class="info-btn" aria-label="More Info"><i class="fas fa-info-circle"></i></button></h3>
+                                <div class="price">₹29,999</div>
+                                <span class="period">Starting from</span>
+                            </div>
+                            <div class="package-body">
+                                <ul>
+                                    <li><i class="fas fa-plus-circle"></i> <strong>Everything in Elite +</strong></li>
+                                    <li><i class="fas fa-check"></i> Online Product Catalog</li>
+                                    <li><i class="fas fa-check"></i> <strong>UPI/Payment Integration</strong></li>
+                                    <li><i class="fas fa-check"></i> Admin Panel (Manage Site)</li>
+                                    <li><i class="fas fa-check"></i> Order Management</li>
+                                </ul>
+                                <a href="#contact" class="btn-select">Select E-Store</a>
+                            </div>
+                        </div>
+                        <div class="package-card-back">
+                            <div class="back-header">
+                                <h3>E-Store Details</h3>
+                                <button class="close-btn"><i class="fas fa-times"></i></button>
+                            </div>
+                            <div class="back-content">
+                                <p>Turn your website into a 24/7 selling machine with a full-featured e-commerce platform.</p>
+                                <h4>What's Included:</h4>
+                                <ul>
+                                    <li><strong>Product Catalog:</strong> Manage your products with categories, images, and descriptions.</li>
+                                    <li><strong>Seamless Payments:</strong> Integration with Razorpay/UPI for easy online payments.</li>
+                                    <li><strong>Inventory Control:</strong> Easy-to-use admin panel to update stocks and prices.</li>
+                                    <li><strong>Order Tracking:</strong> Automated email notifications for you and your customers.</li>
+                                </ul>
+                                <a href="#contact" class="btn-select">Start Selling</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tier 6: Custom Plan -->
+                <div class="package-card custom-plan">
+                    <div class="package-card-inner">
+                        <div class="package-card-front">
+                            <div class="package-header">
+                                <h3>Custom Plan <button class="info-btn" aria-label="More Info"><i class="fas fa-info-circle"></i></button></h3>
+                                <div class="price">Flexible</div>
+                                <span class="period">As per requirements</span>
+                            </div>
+                            <div class="package-body">
+                                <p class="custom-desc">Have unique needs? We build custom web applications, specialized portals, and complex integrations from scratch.</p>
+                                <ul>
+                                    <li><i class="fas fa-check"></i> Custom Functionality</li>
+                                    <li><i class="fas fa-check"></i> Third-party APIs</li>
+                                    <li><i class="fas fa-check"></i> Scalable Architecture</li>
+                                    <li><i class="fas fa-check"></i> Priority Support</li>
+                                </ul>
+                                <a href="#contact" class="btn-select btn-primary-alt">Let's Discuss</a>
+                            </div>
+                        </div>
+                        <div class="package-card-back">
+                            <div class="back-header">
+                                <h3>Custom Details</h3>
+                                <button class="close-btn"><i class="fas fa-times"></i></button>
+                            </div>
+                            <div class="back-content">
+                                <p>For businesses with specific, complex requirements that go beyond standard website templates.</p>
+                                <h4>What we can build:</h4>
+                                <ul>
+                                    <li><strong>Web Apps:</strong> Specialized tools like booking systems, CRM, or portals.</li>
+                                    <li><strong>API Integrations:</strong> Connect with your existing software or third-party tools.</li>
+                                    <li><strong>Performance:</strong> Architecture designed to handle high traffic and data.</li>
+                                    <li><strong>Maintenance:</strong> Long-term support and dedicated development hours.</li>
+                                </ul>
+                                <a href="#contact" class="btn-select btn-primary-alt">Consult Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="infrastructure-note">
+                <i class="fas fa-info-circle"></i>
+                <p><strong>Note:</strong> Domain name (.com/.in) and Cloud Hosting are external costs. We assist in setup with your own account or bill at actuals (Approx. ₹1,500 - ₹3,000/year).</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="addons" class="addons">
+        <div class="container">
+            <div class="section-header">
+                <h2>Supercharge Your Website</h2>
+                <p>Powerful bonuses to give your business an unfair advantage online.</p>
+            </div>
+            <div class="addon-grid">
+                <div class="addon-card bonus">
+                    <div class="bonus-tag">High Impact</div>
+                    <div class="addon-icon"><i class="fas fa-bolt"></i></div>
+                    <div class="addon-info">
+                        <h4>Lightning Speed Booster</h4>
+                        <p>We optimize every image and script for instant loading.</p>
+                        <div class="addon-footer">
+                            <span class="addon-price">₹999</span>
+                            <span class="value-text">ROI: Instant</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="addon-card bonus">
+                    <div class="bonus-tag">Recommended</div>
+                    <div class="addon-icon"><i class="fas fa-shield-alt"></i></div>
+                    <div class="addon-info">
+                        <h4>Security Shield Pro</h4>
+                        <p>SSL + Daily Malware scans + Automated cloud backups.</p>
+                        <div class="addon-footer">
+                            <span class="addon-price">₹1,499</span>
+                            <span class="value-text">Full Peace of Mind</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="addon-card bonus">
+                    <div class="bonus-tag">Growth Hack</div>
+                    <div class="addon-icon"><i class="fas fa-search-location"></i></div>
+                    <div class="addon-info">
+                        <h4>Local Ranking Rocket</h4>
+                        <p>Get listed in top local directories & rank for local keywords.</p>
+                        <div class="addon-footer">
+                            <span class="addon-price">₹2,499</span>
+                            <span class="value-text">Be #1 Locally</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="addon-card bonus">
+                    <div class="bonus-tag">Brand Boost</div>
+                    <div class="addon-icon"><i class="fas fa-paint-brush"></i></div>
+                    <div class="addon-info">
+                        <h4>Signature Logo Design</h4>
+                        <p>3 concepts + Unlimited revisions + Vector files.</p>
+                        <div class="addon-footer">
+                            <span class="addon-price">₹1,999</span>
+                            <span class="value-text">Identity Matters</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="addon-card bonus">
+                    <div class="bonus-tag">Essential</div>
+                    <div class="addon-icon"><i class="fas fa-envelope-open-text"></i></div>
+                    <div class="addon-info">
+                        <h4>Pro Business Emails</h4>
+                        <p>Look professional with name@yourbrand.com addresses.</p>
+                        <div class="addon-footer">
+                            <span class="addon-price">₹499<small>/year</small></span>
+                            <span class="value-text">Trust Factor +100</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="addon-card bonus">
+                    <div class="bonus-tag">Lead Magnet</div>
+                    <div class="addon-icon"><i class="fab fa-whatsapp-square"></i></div>
+                    <div class="addon-info">
+                        <h4>24/7 WhatsApp AI Bot</h4>
+                        <p>Automatically captures leads even when you're sleeping.</p>
+                        <div class="addon-footer">
+                            <span class="addon-price">₹1,999</span>
+                            <span class="value-text">Never Miss a Lead</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta">
+        <div class="container">
+            <h2>Not sure which package is right for you?</h2>
+            <p>Let's discuss your requirements and find the perfect solution.</p>
+            <a href="#contact" class="btn btn-light">Schedule a Free Consultation</a>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Get In Touch</h2>
+                <p>Fill out the form below and we'll get back to you within 24 hours.</p>
+            </div>
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <h4>Call Us</h4>
+                        <p>+91 98765 43210</p>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <h4>Email Us</h4>
+                        <p>hello@websolutions.in</p>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <h4>Visit Us</h4>
+                        <p>123 Tech Park, Cyber City, Gurugram, India</p>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" placeholder="Phone Number" required>
+                    </div>
+                    <div class="form-group">
+                        <select required name="package">
+                            <option value="" disabled selected>Select Your Package</option>
+                            <option value="starter">Starter Plan — ₹3,999</option>
+                            <option value="growth">Growth Plan — ₹7,999</option>
+                            <option value="pro">Professional Plan (Best Value) — ₹12,999</option>
+                            <option value="elite">Business Elite — ₹19,999</option>
+                            <option value="estore">E-Store (E-commerce) — ₹29,999</option>
+                            <option value="custom">Custom Development — Flexible Pricing</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <p class="form-label">Select Add-ons (Optional):</p>
+                        <div class="addon-checkboxes">
+                            <label><input type="checkbox" value="speed"> Speed Booster (₹999)</label>
+                            <label><input type="checkbox" value="security"> Security Shield Pro (₹1,499)</label>
+                            <label><input type="checkbox" value="seo"> Local Ranking Rocket (₹2,499)</label>
+                            <label><input type="checkbox" value="logo"> Logo Design (₹1,999)</label>
+                            <label><input type="checkbox" value="email"> Pro Business Email (₹499/yr)</label>
+                            <label><input type="checkbox" value="bot"> WhatsApp AI Bot (₹1,999)</label>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Tell us about your project" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary full-width">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; <span id="current-year"></span> WebSolutions. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Card Flip Logic
+            const infoButtons = document.querySelectorAll('.info-btn');
+            const closeButtons = document.querySelectorAll('.close-btn');
+
+            infoButtons.forEach(btn => {
+                btn.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const card = this.closest('.package-card');
+                    card.classList.add('flipped');
+                });
+            });
+
+            closeButtons.forEach(btn => {
+                btn.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const card = this.closest('.package-card');
+                    card.classList.remove('flipped');
+                });
+            });
+
+            // Mobile Menu Logic
+            const menuToggle = document.querySelector('.menu-toggle');
+            const navMenu = document.querySelector('.nav-menu');
+            const navLinks = document.querySelectorAll('.nav-menu a');
+
+            menuToggle.addEventListener('click', () => {
+                navMenu.classList.toggle('active');
+                const icon = menuToggle.querySelector('i');
+                icon.classList.toggle('fa-bars');
+                icon.classList.toggle('fa-times');
+            });
+
+            // Close menu when clicking a link
+            navLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    navMenu.classList.remove('active');
+                    const icon = menuToggle.querySelector('i');
+                    icon.classList.add('fa-bars');
+                    icon.classList.remove('fa-times');
+                });
+            });
+
+            // Set Current Year
+            document.getElementById('current-year').textContent = new Date().getFullYear();
+        });
+    </script>
+</body>
+</html>
